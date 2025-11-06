@@ -1,0 +1,23 @@
+{
+  "name": "cogniverse-os",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "autoprefixer": "^10.4.14",
+    "framer-motion": "^12.23.24",
+    "mongodb": "^5.9.2",
+    "next": "13.5.8",
+    "openai": "^4.10.0",
+    "postcss": "^8.4.21",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "tailwindcss": "^3.4.5"
+  }
+}
